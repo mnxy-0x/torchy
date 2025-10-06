@@ -1,0 +1,8 @@
+# Go files should use LF
+*.go text=auto eol=lf
+go.mod text eol=lf  
+go.sum text eol=lf
+*.md text eol=lf
+
+# Batch files should use CRLF
+*.bat text eol=crlf
